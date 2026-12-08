@@ -1,0 +1,23 @@
+print("[CHETAN RAJPUT, V sem]")
+print("Enrollment No.- 0863CS241056")
+
+time = input("Enter the time HH:MM: ")
+hour = int(time[:2])
+min = int(time[3:])
+
+if hour > 24 or min > 59 or min < 0 or hour < 0:
+    print("Invalid time!")
+elif hour == 24:
+    if min == 0:
+        print("12:00 AM")
+    else:
+        print("Invalid time!")
+elif hour == 0:
+    print(f"12:{min:02d} AM")
+elif hour < 12:
+    print(f"{hour}:{min:02d} AM")
+elif hour == 12:
+    print(f"12:{min:02d} PM")
+else:
+    hour = hour - 12
+    print(f"{hour}:{min:02d} PM")
